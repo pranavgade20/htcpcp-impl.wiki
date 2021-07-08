@@ -2,7 +2,7 @@
 
 ## Requirements:
 - Accept requests to `start` brewing coffee
-- Take up a cup of plain coffee and add to it milk, sweetener, syrup, spice, alcohol if and as requested by the client
+- Take up a cup of plain coffee and add to it milk, sweetener, syrup, spice and/or alcohol if possible (allowed in coffee pot but not in tea pot) and as requested by the client, else signal inability of the pot to brew coffee.
 - Keep brewing the cup of coffee until receipt of command to `stop` brewing, and then remove the ready cup of coffee from itself.
 
 ## How Pot Satisfies the Requirements:
