@@ -11,15 +11,4 @@ The server will have several classes(pot, coffee pot, tea pot) modeling real-wor
 - [A Web Server](https://github.com/pranavgade20/htcpcp-impl/wiki/Requirement:-A-Web-Server)
 - [Deploying Multiple Instances of the Server](https://github.com/pranavgade20/htcpcp-impl/wiki/Requirement:-Deploying-Multiple-Instances-of-the-Server)
 
-## Technologies Used
-All the major technologies used are listed below, and a detailed document dictating the detailed use case can be found on further pages in the documentation.
-- CPP/C
-- CMake
-- CTest
-- Kubernetes
-- Docker
-- Git
 
-## Future Scope
-As the scope of future developments in this project, there can be several additions such as the development of a GUI client for ease of use, increasing the number of available additions and extending support towards IoT devices, and further improving documentation.
-Detailed analysis can be found on further pages in the documentation.
