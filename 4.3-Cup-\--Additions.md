@@ -22,3 +22,5 @@
   - Syrup: Vanilla, Almond, Raspberry, Chocolate
   - Spice: Cinnamon, Nutmeg, Clove, Cardamom
   - Alcohol: Whisky, Rum, Kahlua, Aquavit
+
+![class diagram](https://github.com/pranavgade20/htcpcp-impl/blob/master/images/cup.svg)
