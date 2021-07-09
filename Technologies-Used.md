@@ -5,6 +5,6 @@ All the major technologies used are listed below, and a detailed document dictat
 - CTest
 - Kubernetes
 - Docker
-- Git
 - Doxygen 
 - Mermaid JS
+- Git
