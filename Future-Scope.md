@@ -5,4 +5,4 @@ As for the scope of future developments in this project, there can be several ad
 - adding more pots like combined pot, instant pot, etc
 - further improving documentation.
 
-[Class Diagram](https://github.com/pranavgade20/htcpcp-impl/blob/master/images/class_digram_fs.svg)
+[Class Diagram](![class diagram](https://github.com/pranavgade20/htcpcp-impl/blob/master/images/class_digram_fs.svg))
