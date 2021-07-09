@@ -1,5 +1,5 @@
 ## Requirements:
-* Accept a response code and gets a response string accordingly.
+* Accept a response code and get a response string accordingly.
 
 ## How Response satisfies the Requirements:
 * On creating a new Response object, either of the two constructors are called depending on the parameters.
