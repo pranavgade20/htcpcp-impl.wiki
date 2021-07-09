@@ -1,4 +1,6 @@
-
-
-As the scope of future developments in this project, there can be several additions such as the development of a GUI client for ease of use, increasing the number of available additions and extending support towards IoT devices, and further improving documentation.
-Detailed analysis can be found on further pages in the documentation.
+As for the scope of future developments in this project, there can be several additions such as:
+- extending support towards IoT devices
+- increasing the number of available additions
+- the development of a GUI client for ease of use 
+- adding more pots like combined pot, instant pot, etc
+- further improving documentation.
