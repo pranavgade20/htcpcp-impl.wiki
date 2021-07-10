@@ -3,7 +3,7 @@
 ***
 
 
-# Cup
+**Cup**
 
 It should allow addition of a variety of milk, sweetener, syrup, spice and / or alcohol to the coffee inside it, and it should be possible to describe the cup of coffee by it's additions
 
@@ -11,8 +11,7 @@ The `Cup` class has private fields for milk, sweetener, syrup, spice, and alcoho
 
 ![class diagram](https://github.com/pranavgade20/htcpcp-impl/blob/master/images/cup.svg)
 
-# Additions (MilkType, SweetenerType, SyrupType, SpiceType, AlcoholType)
-
+**Additions (MilkType, SweetenerType, SyrupType, SpiceType, AlcoholType)**
 Each addition type should allow only a certain set of values
 
 Each addition is an enum class defined with a set of values according to the specification. Each addition type and it's permitted values are as follows:
