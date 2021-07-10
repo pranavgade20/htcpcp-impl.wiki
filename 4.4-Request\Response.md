@@ -8,7 +8,7 @@ All of these are stored as a state variable in the request object.
 ***
 
 
-1. **Response**
+2. **Response**
 
 It should accept a response_code integer and get a response string accordingly. Additionally, it will set headers and send them to the client using sockets.
 
