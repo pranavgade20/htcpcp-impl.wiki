@@ -1,4 +1,7 @@
-### The Coffee brewed by the Pot is contained in a Cup where all the additions of special ingredients to it are made
+**The Coffee brewed by the Pot is contained in a Cup where all the additions of special ingredients to it are made**
+
+***
+
 
 # Cup
 
