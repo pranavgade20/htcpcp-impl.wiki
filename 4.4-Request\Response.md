@@ -1,4 +1,4 @@
-i. **Request**
+- **Request**
 
 We start with listening for incoming requests and then pass them onto the request constructor.
 The request constructor will parse input from the socket and parse the text as per the HTTP Request [RFC 2616](https://datatracker.ietf.org/doc/html/rfc2616)/HTCPCP [RFC 2324](https://datatracker.ietf.org/doc/html/rfc2324). 
@@ -8,7 +8,7 @@ All of these are stored as a state variable in the request object.
 ***
 
 
-ii. **Response**
+- **Response**
 
 It should accept a response_code integer and get a response string accordingly. Additionally, it will set headers and send them to the client using sockets.
 
