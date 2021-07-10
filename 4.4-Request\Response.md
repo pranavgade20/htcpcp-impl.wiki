@@ -1,5 +1,8 @@
 ## Request
-We start with listening for incoming requests and then pass it onto the request constructor which parses input from the socket and parses text as per the HTTP Request [RFC 2616](https://datatracker.ietf.org/doc/html/rfc2616)/HTCPCP [RFC 2324](https://datatracker.ietf.org/doc/html/rfc2324) this gives us the headers(Host, User, Accept, Accept-Language, Content-Type, and Accept-Additions) additions(milk-type,syrup-type,alcohol-type,sweetener-type, and spice-type) and body all these are stored as a state variable in the request object. 
+We start with listening for incoming requests and then pass them onto the request constructor.
+The request constructor will parse input from the socket and parse the text as per the HTTP Request [RFC 2616](https://datatracker.ietf.org/doc/html/rfc2616)/HTCPCP [RFC 2324](https://datatracker.ietf.org/doc/html/rfc2324). 
+This gives us the headers in a `header map`(Host, User, Accept, Accept-Language, Content-Type, and Accept-Additions) and additions in `additions map`(milk-type,syrup-type,alcohol-type,sweetener-type, and spice-type) and the body.
+All of these are stored as a state variable in the request object. 
 
 
 ## Response
